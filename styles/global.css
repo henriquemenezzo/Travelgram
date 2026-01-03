@@ -46,3 +46,8 @@ a:hover{
 .bg-surface-color{
   background-color: var(--surface-color);
 }
+
+a img:hover{
+  cursor: pointer;
+  color: var(--brand-color);
+}
