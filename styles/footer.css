@@ -1,0 +1,16 @@
+footer{
+  padding-block: 24px;
+  display: flex;
+  justify-content: space-between;
+}
+footer p{
+  font: var(--text-md);
+  color: var(--text-color-secondary);
+}
+footer ul{
+  list-style: none;
+  display: flex;
+  gap: 16px;
+  font: var(--text-md);
+  color: var(--text-color-secondary);
+}
